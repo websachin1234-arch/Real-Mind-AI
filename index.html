@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Real Mind AI</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+
+<body>
+    <div class="scroll-progress"></div>
+
+    <div class="cursor-glow"></div>
+
+    <div class="background-blur blur1"></div>
+    <div class="background-blur blur2"></div>
+    <div class="background-blur blur1"></div>
+    <div class="background-blur blur2"></div>
+    <header>
+
+        <div class="container">
+            <div id="loader">
+                <div class="spinner"></div>
+            </div>
+
+            <nav class="navbar">
+
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <span>Real</span>Mind AI
+                </a>
+
+                <!-- Menu -->
+                <ul class="nav-links">
+
+                    <li><a href="#">Home</a></li>
+
+                    <li><a href="#">Features</a></li>
+
+                    <li><a href="#">How It Works</a></li>
+
+                    <li><a href="#">Pricing</a></li>
+
+                    <li><a href="#">Contact</a></li>
+
+                </ul>
+
+
+                <a href="#" class="btn-primary">
+
+                    Start AI
+
+                </a>
+                <button id="theme-toggle">
+                    🌙
+                </button>
+                <button class="menu-toggle">
+                    ☰
+                </button>
+
+            </nav>
+
+        </div>
+
+    </header>
+    <section id="home" class="hero">
+
+        <div class="container hero-container">
+
+            <div class="hero-content" data-aos="fade-right">
+                <span class="tag">
+                    🚀 AI Powered Web Agency
+                </span>
+
+                <h1>
+                    Build Your<span id="typing"></span> Dream Website with AI
+                </h1>
+
+                <p>
+                    Tell us about your business and our AI will understand your requirements, estimate your budget,
+                    predict the timeline, and generate a professional proposal within minutes.
+                </p>
+
+                <div class="hero-btn">
+
+                    <a href="#" class="btn-primary">
+                        Start AI Consultation
+                    </a>
+
+                    <a href="#" class="btn-secondary">
+                        Watch Demo
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <div class="dashboard-card" data-aos="fade-left">
+
+                    <h3>AI Analysis</h3>
+                    <div class="progress">
+                        <div class="progress-bar"></div>
+                    </div>
+
+                    <div class="item">
+                        <span>Budget</span>
+                        <strong>₹45,000</strong>
+                    </div>
+
+                    <div class="item">
+                        <span>Timeline</span>
+                        <strong>15 Days</strong>
+                    </div>
+
+                    <div class="item">
+                        <span>Status</span>
+                        <strong>Proposal Ready</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="stats">
+        <div class="container">
+
+            <div class="stats-container">
+
+                <div class="stat-card" data-aos="zoom-in">
+                    <h2 class="counter" data-target="500">0</h2>
+                    <p>Projects Estimated</p>
+                </div>
+
+                <div class="stat-card " data-aos="zoom-in">
+                    <h2 class="counter" data-target="2">0</h2>
+                    <p>Average Response</p>
+                </div>
+
+                <div class="stat-card " data-aos="zoom-in">
+                    <h2 class="counter" data-target="24">0</h2>
+                    <p>AI Available</p>
+                </div>
+
+                <div class="stat-card " data-aos="zoom-in">
+                    <h2 class="counter" data-target="95">0</h2>
+                    <p>Client Satisfaction</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section id="how-it-works" class="how-it-works">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>How It Works</h2>
+
+                <p>
+                    Get your website planned in just four simple steps.
+                </p>
+
+            </div>
+
+            <div class="steps">
+
+                <div class="step-card" data-aos="fade-up">
+
+                    <div class="step-number">01</div>
+
+                    <h3>Tell Your Idea</h3>
+
+                    <p>
+                        Share your business idea and website goals.
+                    </p>
+
+                </div>
+
+                <div class="step-card" data-aos="fade-up">
+
+                    <div class="step-number">02</div>
+
+                    <h3>AI Analysis</h3>
+
+                    <p>
+                        AI understands your project requirements.
+                    </p>
+
+                </div>
+
+                <div class="step-card" data-aos="fade-up">
+
+                    <div class="step-number">03</div>
+
+                    <h3>Estimate</h3>
+
+                    <p>
+                        Get budget and timeline instantly.
+                    </p>
+
+                </div>
+
+                <div class="step-card" data-aos="fade-up">
+
+                    <div class="step-number">04</div>
+
+                    <h3>Proposal</h3>
+
+                    <p>
+                        Download your professional proposal.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section id="features" class="features">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Powerful AI Features</h2>
+
+                <p>
+                    Everything you need to plan and manage your website project.
+                </p>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <div class="feature-card ">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI Requirement Analysis</h3>
+                    <p>AI understands your business requirements automatically.</p>
+                </div>
+
+                <div class="feature-card ">
+                    <div class="feature-icon">💰</div>
+                    <h3>Budget Estimation</h3>
+                    <p>Instant project cost estimation based on your needs.</p>
+                </div>
+
+                <div class="feature-card ">
+                    <div class="feature-icon">📄</div>
+                    <h3>Proposal Generator</h3>
+                    <p>Create a professional proposal within minutes.</p>
+                </div>
+
+                <div class="feature-card ">
+                    <div class="feature-icon">⏱</div>
+                    <h3>Timeline Prediction</h3>
+                    <p>Know how long your project will take.</p>
+                </div>
+
+                <div class="feature-card ">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure Data</h3>
+                    <p>Your project information remains safe and private.</p>
+                </div>
+
+                <div class="feature-card ">
+                    <div class="feature-icon">📊</div>
+                    <h3>Lead Dashboard</h3>
+                    <p>Manage all client inquiries from one dashboard.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="dashboard-preview">
+
+        <div class="container dashboard-wrapper">
+
+            <div class="dashboard-left">
+
+                <span class="section-tag">AI Dashboard</span>
+
+                <h2>See Your Project Before Development Starts</h2>
+
+                <p>
+                    Real Mind AI analyzes your requirements and instantly prepares
+                    budget, timeline and project summary.
+                </p>
+
+                <a href="#" class="btn-primary">
+                    Try Demo
+                </a>
+
+            </div>
+
+            <div class="dashboard-right">
+
+                <div class="preview-card">
+
+                    <h3>Project Summary</h3>
+
+                    <div class="preview-item">
+                        <span>Budget</span>
+                        <strong>₹45,000</strong>
+                    </div>
+
+                    <div class="preview-item">
+                        <span>Timeline</span>
+                        <strong>15 Days</strong>
+                    </div>
+
+                    <div class="preview-item">
+                        <span>UI Score</span>
+                        <strong>95%</strong>
+                    </div>
+
+                    <div class="preview-item">
+                        <span>Status</span>
+                        <strong>Ready</strong>
+                    </div>
+
+                    <button class="btn-primary">
+                        Download Proposal
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="ai-consultation" id="consultation">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Get Your AI Project Analysis</h2>
+
+                <p>
+                    Fill in your project details and let Real Mind AI generate a professional estimate.
+                </p>
+
+            </div>
+
+            <div class="consultation-box">
+
+                <form class="consultation-form">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input id="fullName" type="text" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input id="email" type="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Business Name</label>
+                        <input id="business" type="text" placeholder="Your company name">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Website Type</label>
+
+                        <select id="websiteType" required>
+
+                            <option value="" selected disabled>Select Website Type</option>
+
+                            <option>Business Website</option>
+                            <option>Portfolio</option>
+                            <option>E-Commerce</option>
+                            <option>Landing Page</option>
+                            <option>AI SaaS</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label>Budget Range</label>
+
+                        <select id="budget" required>
+
+                            <option value="" selected disabled>Select Budget</option>
+
+                            <option>₹10k - ₹30k</option>
+                            <option>₹30k - ₹60k</option>
+                            <option>₹60k - ₹1L</option>
+                            <option>₹1L+</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label>Timeline</label>
+
+                        <select id="timeline" required>
+
+                            <option value="" selected disabled>Select Timeline</option>
+
+                            <option>1 Week</option>
+                            <option>2 Weeks</option>
+                            <option>1 Month</option>
+                            <option>2 Months</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label>Number of Pages</label>
+
+                        <input id="pages" type="number" placeholder="Example : 8" required min="1">
+
+                    </div>
+
+                    <div class="form-group">
+                        <label>Company Size</label>
+
+                        <select id="companySize" required>
+
+                            <option value="" selected disabled>Select Company Size</option>
+
+                            <option>Startup</option>
+                            <option>Small Business</option>
+                            <option>Agency</option>
+                            <option>Enterprise</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group full-width">
+
+                        <label>Project Description</label>
+
+                        <textarea id="description" rows="6" placeholder="Describe your project requirements..." required
+                            minlength="30"></textarea>
+
+                    </div>
+
+                    <div class="form-error" id="formError"></div>
+
+                    <div class="full-width">
+
+                        <button type="submit" class="btn-primary" id="generateBtn">
+
+                            🚀 Generate AI Proposal
+
+                        </button>
+
+                    </div>
+
+                </form>
+                <div class="proposal-result" id="proposalResult">
+
+                    <div id="waitingState">
+
+                        <h3>🤖 Waiting For AI Analysis</h3>
+
+                        <p>
+                            Fill the form on the left and click
+                            <b>Generate AI Proposal</b>.
+                        </p>
+
+                    </div>
+
+                    <div class="proposal-grid">
+
+                        <div class="proposal-item">
+                            <h4>Estimated Budget</h4>
+                            <p id="proposalBudget">--</p>
+                        </div>
+
+                        <div class="proposal-item">
+                            <h4>Timeline</h4>
+                            <p id="proposalTimeline">--</p>
+                        </div>
+
+                        <div class="proposal-item">
+                            <h4>Website Type</h4>
+                            <p id="proposalType">--</p>
+                        </div>
+
+                        <div class="proposal-item">
+                            <h4>Project Pages</h4>
+                            <p id="proposalPages">--</p>
+                        </div>
+
+                    </div>
+
+                    <div class="proposal-text">
+
+                        <h4>AI Recommendation</h4>
+
+                        <p id="proposalRecommendation">
+
+                            Your AI recommendation will appear here.
+
+                        </p>
+
+                    </div>
+                    <div class="proposal-analysis">
+
+                        <h4>📊 AI Project Analysis</h4>
+
+                        <div class="analysis-grid">
+
+                            <div class="analysis-card">
+                                <h5>Complexity</h5>
+                                <p id="complexity">--</p>
+                            </div>
+
+                            <div class="analysis-card">
+                                <h5>AI Score</h5>
+                                <p id="aiScore">--</p>
+                            </div>
+
+                            <div class="analysis-card">
+                                <h5>Development Time</h5>
+                                <p id="developmentTime">--</p>
+                            </div>
+
+                            <div class="analysis-card">
+                                <h5>Status</h5>
+                                <p id="projectStatus">Pending</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="budget-breakdown">
+
+                        <h4>💰 Budget Breakdown</h4>
+
+                        <p>
+                            <span>Base Cost</span>
+                            <strong id="baseCost">--</strong>
+                        </p>
+
+                        <p>
+                            <span>Page Cost</span>
+                            <strong id="featureCost">--</strong>
+                        </p>
+
+                        <p>
+                            <span>Total Cost</span>
+                            <strong id="totalCost">--</strong>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="testimonials">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>What Our Clients Say</h2>
+
+                <p>
+                    Trusted by startups, agencies and business owners.
+                </p>
+
+            </div>
+
+            <div class="testimonial-grid">
+
+                <div class="testimonial-card">
+
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        "Real Mind AI saved us days of planning. The budget and proposal were almost perfect."
+                    </p>
+
+                    <h4>Aman Sharma</h4>
+
+                    <span>Startup Founder</span>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        "The AI estimated our project timeline very accurately. Highly recommended."
+                    </p>
+
+                    <h4>Rahul Verma</h4>
+
+                    <span>Agency Owner</span>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        "The proposal generation feature impressed our entire team."
+                    </p>
+
+                    <h4>Priya Gupta</h4>
+
+                    <span>Business Owner</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="faq">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Frequently Asked Questions</h2>
+
+                <p>
+                    Everything you need to know before starting your project.
+                </p>
+
+            </div>
+
+            <div class="faq-container">
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        How does Real Mind AI work?
+
+                        <span>+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Simply describe your project. Our AI analyzes your requirements
+                            and generates a budget, timeline and proposal.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        How is the budget calculated?
+
+                        <span>+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Budget is estimated based on project complexity,
+                            features and development time.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        Can I modify my project later?
+
+                        <span>+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Yes. You can update your requirements before development starts.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="faq-item">
+
+                    <button class="faq-question">
+
+                        How long does it take?
+
+                        <span>+</span>
+
+                    </button>
+
+                    <div class="faq-answer">
+
+                        <p>
+                            Depending on the project size, development usually takes
+                            between one and six weeks.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="chat-section">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Talk With AI</h2>
+
+                <p>Ask anything about your website project.</p>
+
+            </div>
+
+            <div class="chat-box">
+
+                <div class="chat-messages" id="chatMessages">
+
+                    <div class="message ai">
+                        Hello 👋 I'm Real Mind AI. How can I help you?
+                    </div>
+
+                </div>
+
+                <div class="chat-input">
+
+                    <input type="text" id="userInput" placeholder="Type your message...">
+
+                    <button id="sendBtn">
+
+                        Send
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="proposal-history">
+
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Saved AI Proposals</h2>
+                <p>Your previously generated proposals.</p>
+            </div>
+
+            <div id="historyContainer">
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="cta">
+
+        <div class="container">
+
+            <div class="cta-box">
+
+                <h2>
+                    Ready to Build Your Dream Website?
+                </h2>
+
+                <p>
+
+                    Let Real Mind AI analyze your project,
+                    estimate your budget and prepare your proposal
+                    within minutes.
+
+                </p>
+
+                <div class="cta-buttons">
+
+                    <a href="#" class="btn-primary">
+
+                        Start Free Analysis
+
+                    </a>
+
+                    <a href="#" class="btn-secondary">
+
+                        Book a Meeting
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <h2>Real Mind AI</h2>
+
+                <p>
+                    Build professional websites with AI powered planning,
+                    estimation and proposal generation.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#Features">Features</a></li>
+                    <li><a href="#Pricing">Pricing</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Services</h3>
+
+                <ul>
+
+                    <li>Website Development</li>
+                    <li>UI/UX Design</li>
+                    <li>AI Consultation</li>
+                    <li>SEO</li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Contact</h3>
+
+                <p>support@realmindai.com</p>
+
+                <p>India</p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 Real Mind AI. All Rights Reserved.
+
+        </div>
+
+    </footer>
+    <button id="backToTop" aria-label="Back to Top">
+        ↑
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/config.js"></script>
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>

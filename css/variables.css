@@ -1,0 +1,20 @@
+:root{
+
+    --primary:#6D5EF5;
+    --secondary:#00D4FF;
+
+    --bg:#0B1020;
+    --card:#141B34;
+
+    --white:#ffffff;
+    --text:#AEB7D0;
+
+    --success:#22C55E;
+
+    --radius:18px;
+
+    --transition:0.3s ease;
+
+    --container:1200px;
+
+}
